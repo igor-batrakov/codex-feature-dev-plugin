@@ -42,11 +42,13 @@ You can also select `feature-dev` from `/skills`.
 ## Optional Custom Agents
 
 The plugin works without extra setup. For better parallel exploration,
-architecture, and review roles, copy the optional agents:
+architecture, and review roles, clone the repository and copy the optional
+agents:
 
 ```bash
+git clone https://github.com/igor-batrakov/codex-feature-dev-plugin.git /tmp/codex-feature-dev-plugin
 mkdir -p ~/.codex/agents
-cp optional-agents/*.toml ~/.codex/agents/
+cp /tmp/codex-feature-dev-plugin/optional-agents/*.toml ~/.codex/agents/
 ```
 
 Restart Codex after copying agent files.

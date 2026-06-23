@@ -1,0 +1,20 @@
+{
+  "name": "boost-tools",
+  "interface": {
+    "displayName": "BOOST Tools"
+  },
+  "plugins": [
+    {
+      "name": "feature-dev",
+      "source": {
+        "source": "local",
+        "path": "./plugins/feature-dev"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}
